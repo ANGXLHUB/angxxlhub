@@ -8,9 +8,9 @@ bin-release/
 .settings/
 
 # Executables
-*.swf
-*.air
-*.ipa
+*.angxxlhub
+*.lua
+*.
 *.apk
 
 # Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
